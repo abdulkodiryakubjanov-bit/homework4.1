@@ -1,14 +1,11 @@
-import logo from './logo.svg';
-import './App.css';
 
 function App() {
   return (
     <div className="App">
+      <h1>My homework</h1>
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
+       <h1>Hello, Mr.Abdukarim!</h1>
+       <h2>Hello, world!</h2>
         <a
           className="App-link"
           href="https://reactjs.org"
